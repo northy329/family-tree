@@ -1,6 +1,6 @@
 {
  "_HOW_TO_EDIT": "Change the text below, save, commit, push. GitHub rebuilds the site in about a minute. RULE: never type a straight double-quote (\") inside any text. Use a curly quote or a single quote. Everything else is safe.",
- "lastUpdated": "26 October 2026",
+ "lastUpdated": "29 October 2026",
  "people": {
   "johnhogan": {
    "name": "John Hogan Foley",
@@ -4507,7 +4507,7 @@
     ],
     [
      "Occupation",
-     "Mechanic and stock-car racer"
+     "Mechanic · raced at <b>Lonsdale</b>, Cumberland, Rhode Island"
     ],
     [
      "C.C.C.",
@@ -4516,6 +4516,14 @@
     [
      "National Guard",
      "Private, Battery K, <b>243rd Coast Artillery</b>, Rhode Island"
+    ],
+    [
+     "Discharged",
+     "<b>16 December 1937</b>, Providence · expiration of enlistment"
+    ],
+    [
+     "Re-enlisted",
+     "<b>17 December 1937</b>, the next day"
     ],
     [
      "Died",
@@ -4544,10 +4552,23 @@
      "uncertain": true
     },
     {
-     "t": "<b>The Rhode Island National Guard.</b> He enlisted at Pawtucket and served as a private in Battery K of the <b>243rd Coast Artillery</b>, the harbour defence regiment that manned the guns at the mouth of Narragansett Bay. He qualified as a second class gunner. No prior service, no battles, no decorations. Knowledge of any vocation: <i>mechanic</i>. Character: <i>Excellent</i>."
+     "t": "<b>The Rhode Island National Guard.</b> He enlisted at Pawtucket aged twenty-one, which puts the first enlistment in December 1934, and served as a private in Battery K of the <b>243rd Coast Artillery</b>, the harbour defence regiment that manned the guns at the mouth of Narragansett Bay. He qualified as a second class gunner. No prior service, no battles, no decorations. Knowledge of any vocation: <i>mechanic</i>. Character: <i>Excellent</i>."
     },
     {
-     "t": "He was honourably discharged at Providence on the 16th of December, on expiration of his enlistment, five feet six, brown eyes, brown hair, physical condition good, and by then married. He was twenty-one when he enlisted, which places it in 1934; the year digits on both the enlistment record and the discharge are too faint in the surviving copy to read.",
+     "t": "<b>He signed on again the next morning.</b> John Brennan has now read the years off both documents. He was honourably discharged at Providence on <b>16 December 1937</b> on expiration of his three-year enlistment, five feet six, brown eyes, brown hair, physical condition good. The enlistment record is dated <b>17 December 1937</b>. One day out of uniform."
+    },
+    {
+     "t": "<b>And his daughter was four days old.</b> Jeanne was born on Monday 13 December 1937. He was discharged on the Thursday and signed on again on the Friday. Whatever else was going on in that house, he did not think twice about the Guard."
+    },
+    {
+     "t": "John Brennan reads the second document as a move from the Guard to the regular Army. The enlistment record is signed by Capt. Philip G. Timberlake, commanding Battery K of the 243rd, which is the same National Guard battery he had just left, and that points to an ordinary re-enlistment in place rather than a transfer. The question is open.",
+     "uncertain": true
+    },
+    {
+     "t": "<b>The car was not his.</b> Written on the back of the racing photograph: <i>Henry J. Foley @ Lousdale Speedway, Bertha Small's Car</i>. That is the <b>Lonsdale Sports Arena</b>, a third-of-a-mile banked paved oval on Mendon Road in Cumberland, Rhode Island, two miles up the Blackstone from Pawtucket and a short run from his own door. It ran from 1947 to 1956, so the photograph falls somewhere in those nine years. A Stop and Shop plaza stands on the ground now."
+    },
+    {
+     "t": "Owner and driver were separate jobs on the New England short tracks, and he was driving for <b>Bertha Small</b>. Nothing else about her has turned up yet. A woman owning a stock car in Rhode Island in the early fifties is worth somebody chasing.",
      "uncertain": true
     },
     {
@@ -4566,7 +4587,7 @@
    "photos": [
     {
      "key": "jm_henry_stockcar",
-     "cap": "<b>Number 23.</b> This tree has called him a stock-car racer from the start, on family memory alone. Here is the car, and here is Henry beside the front wing of it. Courtesy of Jeanne Mumford."
+     "cap": "<b>Number 23, at Lonsdale.</b> Inscribed on the reverse: <i>Henry J. Foley @ Lousdale Speedway, Bertha Small's Car</i>. The Lonsdale Sports Arena at Cumberland, Rhode Island, ran from 1947 to 1956. The car belonged to Bertha Small. Courtesy of Jeanne Mumford. Read from the reverse by John Brennan, October 2026."
     },
     {
      "key": "jm_henry_baptism",
@@ -4582,11 +4603,11 @@
     },
     {
      "key": "jm_henry_ng_discharge",
-     "cap": "National Guard of the United States and of the State of Rhode Island. Honourable discharge of Private Henry J. Foley, Battery K, 243rd Coast Artillery, at Providence on 16 December, by reason of expiration of enlistment. Born in Seekonk; twenty-one at enlistment; a mechanic; brown eyes, brown hair, five feet six. Courtesy of Jeanne Mumford."
+     "cap": "National Guard of the United States and of the State of Rhode Island. Honourable discharge of Private Henry J. Foley, Battery K, 243rd Coast Artillery, at Providence on <b>16 December 1937</b>, by reason of expiration of enlistment. Born in Seekonk; twenty-one at enlistment; a mechanic; brown eyes, brown hair, five feet six. Courtesy of Jeanne Mumford."
     },
     {
      "key": "jm_henry_enlistment",
-     "cap": "His enlistment record. Enlisted at Pawtucket, Rhode Island. Prior service: none. Battles, engagements, skirmishes, expeditions: none. Qualification in arms: second class gunner. Character: <b>Excellent</b>. Marital condition: married. Signed by Capt. Philip G. Timberlake, commanding Battery K. Courtesy of Jeanne Mumford."
+     "cap": "His enlistment record, dated <b>17 December 1937</b>, the day after his discharge. Prior service: none. Battles, engagements, skirmishes, expeditions: none. Qualification in arms: second class gunner. Character: <b>Excellent</b>. Marital condition: married. Signed by Capt. Philip G. Timberlake, commanding Battery K. Courtesy of Jeanne Mumford."
     }
    ],
    "pl": "Seekonk → Hebronville MA"
@@ -4681,6 +4702,13 @@
      "t": "She appears in the 1940 census in her parents' household along with her grandmother Sarah."
     },
     {
+     "t": "<b>The baby in the wicker pram is her.</b> It sat on this page as an open question, Henry in 1913 or Jeanne in 1938, until John Brennan turned the print over. The reverse reads <i>Jeanne, Burnside Avenue, Seekonk</i>."
+    },
+    {
+     "t": "Burnside Avenue is the street the Veno family had lived on for fifty years, though their house was given as Hebronville in Attleboro rather than Seekonk. Whether that is the same road running over the town line, a second Burnside Avenue, or simply how the family wrote it down, nobody has checked.",
+     "uncertain": true
+    },
+    {
      "t": "<b>She married at three o'clock on a Saturday afternoon in 1955</b>, at St John's Episcopal Church in Ashton, Rhode Island, in a ballerina gown of ice blue brocade and a corsage of white orchids. Her aunt, Mrs. Norman Prew, was matron of honour in fawn brocade and red roses. Richard F. Mumford stood as best man for his cousin. The ushers were her uncle Frank B. Johnson and Lieut. William R. Mumford of Las Vegas. The reception was in the social room of the Chapel of the Four Corners, Cumberland, and the couple went to live in Pittsfield."
     },
     {
@@ -4697,7 +4725,8 @@
     "mumfordFred",
     "mumfordDale",
     "venoSarah",
-    "danielf"
+    "danielf",
+    "venoGeorgeHenry"
    ],
    "photos": [
     {
@@ -4719,8 +4748,7 @@
     },
     {
      "key": "jm_pram_baby",
-     "cap": "<b>Unidentified.</b> A baby in a wicker pram, a barn and an early motor car behind. It came in the same envelope as the Foley certificates, so it is a Foley. On the date of the car it is either Henry in 1913 or Jeanne herself about 1938. Nothing is written on the back. Courtesy of Jeanne Mumford.",
-     "uncertain": true
+     "cap": "<b>Jeanne herself.</b> Written on the reverse: <i>Jeanne, Burnside Avenue, Seekonk</i>. She was born in December 1937, so this is the summer of 1938 or thereabouts. The car and the barn behind her are unidentified. Courtesy of Jeanne Mumford. Read from the reverse by John Brennan, October 2026."
     }
    ],
    "pl": "Seekonk MA → Cumberland RI"
