@@ -1,6 +1,6 @@
 {
  "_HOW_TO_EDIT": "Change the text below, save, commit, push. GitHub rebuilds the site in about a minute. RULE: never type a straight double-quote (\") inside any text. Use a curly quote or a single quote. Everything else is safe.",
- "lastUpdated": "29 October 2026",
+ "lastUpdated": "29 November 2026",
  "people": {
   "johnhogan": {
    "name": "John Hogan Foley",
@@ -783,7 +783,7 @@
     ],
     [
      "Married",
-     "<b>Mairead “Peg” O’Brien</b> (1899–1995), Cumann na mBan"
+     "<b>Mairead “Peg” O’Brien</b> (1899–1995), <b>1938</b>, Cumann na mBan"
     ],
     [
      "Trade",
@@ -7194,13 +7194,17 @@
    ]
   },
   "h_arthur": {
-   "name": "Arthur Hamilton",
+   "name": "Arthur A. Hamilton",
    "kicker": "Hamilton line · Massachusetts",
    "role": "Brittany’s great-grandfather",
    "vitals": [
     [
      "Married",
      "Agnes Frances Hamilton, c. 1920–1925"
+    ],
+    [
+     "Homes",
+     "72 Line Street, Somerville (1943) · 12 Leonard Avenue, Cambridge (1944–46)"
     ],
     [
      "Children",
@@ -7214,7 +7218,7 @@
    ],
    "bio": [
     {
-     "t": "Named in his son Daniel’s 2015 obituary as the late Arthur Hamilton. Beyond that, nothing is documented: no dates, no birthplace, no occupation."
+     "t": "Named in his son Daniel’s 2015 obituary as the late Arthur Hamilton. Dan’s 1943 Navy induction record gives his middle initial, <b>Arthur A. Hamilton</b>, and names him next of kin at 72 Line Street, Somerville. By April 1944 Dan’s mother was at 12 Leonard Avenue, Cambridge, and that is the address Dan went home to in 1946. No dates, birthplace or occupation are documented yet."
     },
     {
      "t": "Dan was born in Cambridge in 1925 and raised in Somerville, so Arthur’s records should sit in Middlesex County. The marriage record to Agnes is the document that matters most, because it will name both sets of parents and settle the question below."
@@ -7350,7 +7354,7 @@
   "h_dan": {
    "name": "Daniel John Hamilton",
    "kicker": "The maternal line",
-   "role": "Brittany’s grandfather",
+   "role": "Brittany’s grandfather · Navy radar technician, 1943–46",
    "vitals": [
     [
      "Born",
@@ -7362,7 +7366,7 @@
     ],
     [
      "Parents",
-     "Arthur Hamilton & Agnes Frances Hamilton"
+     "Arthur A. Hamilton & Agnes Frances Hamilton"
     ],
     [
      "Brother",
@@ -7370,27 +7374,47 @@
     ],
     [
      "Raised",
-     "Somerville, Massachusetts · Somerville High School"
+     "72 Line Street, Somerville · Somerville High School"
+    ],
+    [
+     "Before the war",
+     "Baker’s helper, Howell Sisters’ Bakery, Somerville, 1941–43"
+    ],
+    [
+     "At induction",
+     "5 ft 3 in, 123 lb, hazel eyes, brown hair · aged 18"
+    ],
+    [
+     "Service",
+     "U.S. Naval Reserve, drafted · active duty <b>2 September 1943 – 20 April 1946</b> · Honorable"
+    ],
+    [
+     "Service number",
+     "802 70 93"
+    ],
+    [
+     "Rating",
+     "Electronic Technician’s Mate Second Class (radio and radar technician)"
+    ],
+    [
+     "Unit",
+     "Night Fighting Squadron 90, Night Carrier Air Group 90 · detached to destroyer night fighter director teams"
+    ],
+    [
+     "Ships",
+     "USS Colahan · USS Pritchett · USS Chauncey · <b>USS Enterprise</b> · USS Swenning"
+    ],
+    [
+     "Decorations",
+     "Letter of Commendation · Navy Unit Commendation (USS Enterprise) · Asiatic-Pacific Campaign Medal with three battle stars · Philippine Liberation Ribbon with one star · American Campaign Medal · World War II Victory Medal"
     ],
     [
      "Educated",
-     "Massachusetts Institute of Technology"
+     "Massachusetts Institute of Technology, after the war"
     ],
     [
      "Married",
      "Claire Ardell Fairburn"
-    ],
-    [
-     "Service",
-     "U.S. Navy, <b>2 September 1943 – April 1946</b>"
-    ],
-    [
-     "Ships",
-     "USS Colahan · USS Prichett · USS Chauncey · USS Swenning · <b>USS Enterprise</b>"
-    ],
-    [
-     "Decorations",
-     "Asiatic-Pacific Campaign ribbon with three battle stars · Philippine Liberation ribbon"
     ],
     [
      "Career",
@@ -7403,23 +7427,36 @@
    ],
    "bio": [
     {
-     "t": "Cambridge born, Somerville raised, and at sea before he was twenty. He enlisted on 2 September 1943 and served until April 1946."
+     "t": "Cambridge born, Somerville raised, and a baker’s helper at eighteen. He was drafted through Local Board 134 in Somerville, inducted into the Naval Reserve at Boston on 26 August 1943, and called to active duty on 2 September. His whole wartime story is now documented: in November 2026 the family received his complete Navy personnel file, 162 pages, from the National Personnel Records Center in St Louis."
     },
     {
-     "t": "<b>Five ships, and one of them is not like the others.</b> Four are Pacific ships. The Colahan fought at Guam, the Palaus, Leyte, Iwo Jima and Okinawa. The Prichett took a bomb hole and later a kamikaze at Okinawa, and held a Navy Unit Commendation for radar picket duty there. The Chauncey was at Wake and Rabaul. The Enterprise was the most decorated American warship of the war."
+     "t": "<b>A year of school before a day at sea.</b> The Navy tested him into its radio and radar technician programme, one of the most selective enlisted tracks of the war. Boot camp at Newport, Rhode Island. A month of Pre-Radio School at the Naval Armory in Chicago. Three months at the Navy’s electrical school at Texas A&amp;M, after which he was rated Radio Technician Third Class in February 1944, six months out of the bakery. Then six and a half months of advanced radio, radar and sonar at Treasure Island, San Francisco, where he graduated 126th of 184 and also qualified in LORAN navigation. His graduation entry flags him as a man who <i>possesses special knowledge or information of value to a foreign power</i>, the Navy’s security designation for anyone trained on radar."
     },
     {
-     "t": "The <b>Swenning</b> was a destroyer escort, and she spent 1944 in the North Atlantic hunting U-boats with the escort carrier Bogue. She did not reach the Pacific until 30 August 1945, after the surrender, and then trained submarines out of Guam until January 1946 before sailing home to Boston, arriving 26 February. Dan was released that April. She may well have brought him home."
+     "t": "He sailed from San Francisco on 21 October 1944, finished the Pacific Fleet radar maintenance school at Pearl Harbor, and on 19 December joined <b>Night Carrier Air Group 90</b>, the night air group flying from USS Enterprise. A week later he was assigned to its fighter squadron, VF(N)-90."
     },
     {
-     "t": "<b>Three battle stars, not eight.</b> Battle stars follow the sailor and not the ship: one for each operation you were personally aboard for. The Colahan earned eight, the Prichett eight, the Chauncey seven. Dan had three, which means he joined the Pacific war late and moved between ships. The Philippine Liberation ribbon is the hard constraint, since it required presence in Philippine waters between 17 October 1944 and 3 September 1945. The likeliest three are Leyte, Iwo Jima and Okinawa."
+     "t": "<b>The fighter director teams.</b> He spent most of 1945 not on the carrier but on destroyers, as the radar technician on a night fighter director team: a few officers and radar specialists who tracked incoming Japanese planes on the destroyer’s radar and talked the squadron’s night fighters onto them. USS Colahan, 5 to 26 January 1945, for the strikes on Luzon, Formosa, Okinawa and the South China Sea raid against Hong Kong, Canton and French Indochina. USS Pritchett, 9 February to 12 March, for the first carrier strikes on Tokyo. USS Chauncey, 14 March to 15 May, for the strikes on Kyushu and the Okinawa campaign. A confidential memo of 17 April 1945 lists him by name on the Chauncey’s team, posted on the radar picket line, the screen of destroyers ahead of the carriers that took the brunt of the kamikaze attacks."
     },
     {
-     "t": "<b>Two open questions about the shape of his life.</b> Five ships in thirty-one months is unusual for a deck rating and typical of a technical specialist. Two of his ships did radar picket work, he went to MIT, and he spent thirty years at Texas Instruments. Navy radar to MIT to semiconductors is one continuous line rather than three unrelated facts, but it is a hypothesis. And it is not established whether MIT came after the war on the GI Bill or during it under the Navy V-12 programme, for which MIT was a host school.",
+     "t": "Enterprise was hit by a kamikaze on 14 May 1945. He was still on the Chauncey that day and rejoined his squadron on the 15th. On 25 May his commanding officer, Lt. Cdr. R. J. McCullough, wrote him a <b>Letter of Commendation</b> for the <i>excellent, efficient, and courageous performance</i> of his duties through all three operations."
+    },
+    {
+     "t": "He joined the crew of <b>USS Enterprise</b> on 2 June 1945 and maintained her radars through the end of the war, with a one-week course on the SR and VG sets at Treasure Island in August. He was promoted to Radio Technician Second Class on 1 October 1945 and left the ship at New York on 8 February 1946, after her runs bringing troops home."
+    },
+    {
+     "t": "<b>The Swenning did not bring him home.</b> An earlier version of this record guessed that she had. In fact he joined her at Boston on 25 March 1946, a month after she got back, and rode her south to the Naval Station at Green Cove Springs, Florida, where the Navy was laying up its surplus escorts. From there he was sent to the separation center at Boston and discharged on <b>20 April 1946</b>: 2 years, 7 months and 25 days. Every conduct mark in his file is a perfect 4.0. On his separation form he named Harvard College as the further education he wanted and electronics as the work."
+    },
+    {
+     "t": "<b>Three battle stars.</b> Battle stars follow the sailor, not the ship, so his three are for operations he was personally present for. The file does not name them. His dates fit the Luzon operation (January 1945, which also earned the Philippine Liberation Ribbon), the Iwo Jima operation (the Tokyo strikes in February) and the Okinawa Gunto operation (March to May).",
      "uncertain": true
     },
     {
-     "t": "His Navy personnel file survives at the National Personnel Records Center in St Louis. Navy records were untouched by the 1973 fire. As next of kin the family can request it, and it would give the rating, the transfer dates, and the three operations behind those stars by name."
+     "t": "<b>Navy radar to MIT to Texas Instruments</b> is now one documented line rather than a guess. His file shows no college at all as of April 1946, which rules out the Navy V-12 programme and means MIT came after the war, most likely on the GI Bill.",
+     "uncertain": true
+    },
+    {
+     "t": "In July 1957, writing from 23 Roosevelt Avenue in North Attleboro, he asked the Navy what decorations he had earned <i>as a member of a fighter director team which served aboard three destroyers, the Colahan, the Prichett and the Chauncey, between January and May 1945</i>. Twelve years on, that was the part of the war he asked about."
     },
     {
      "t": "He died at home on Oakridge Avenue in April 2015. His granddaughter’s brother named a son <b>Bowen Daniel</b> in 2022."
@@ -7436,7 +7473,42 @@
     "g6_brittany"
    ],
    "life": "1925–2015",
-   "pl": "Cambridge → Somerville → North Attleboro"
+   "pl": "Cambridge → Somerville → North Attleboro",
+   "photos": [
+    {
+     "key": "dh_separation",
+     "cap": "His Notice of Separation, Boston, 20 April 1946. Honorable. Every ship, school and ribbon on one page."
+    },
+    {
+     "key": "dh_fdt_memo",
+     "cap": "Confidential, 17 April 1945. The two destroyer night fighter director teams on the radar picket line. “Hamilton, D. J., RT3c” is on the USS Chauncey team."
+    },
+    {
+     "key": "dh_commendation",
+     "cap": "His Letter of Commendation from the commanding officer of Night Fighting Squadron 90, 25 May 1945."
+    },
+    {
+     "key": "dh_summary",
+     "cap": "Summary of Service. Every station from the Boston recruiting office to the USS Swenning, with dates and rating."
+    },
+    {
+     "key": "dh_service_record",
+     "cap": "The service record page, in part handwritten. Radar maintenance aboard Enterprise: SK, SR, SG-1B."
+    },
+    {
+     "key": "dh_treasure_island",
+     "cap": "Graduation from advanced radio and radar school, Treasure Island, 1944: 126th of 184, and qualified in LORAN."
+    },
+    {
+     "key": "dh_nuc_letter",
+     "cap": "August 1946. The Navy Unit Commendation ribbon, awarded to the crew of USS Enterprise, mailed to him in Cambridge."
+    },
+    {
+     "key": "dh_letter_1957",
+     "cap": "His own letter, July 1957, asking what he had earned on the fighter director team."
+    }
+   ],
+   "noThumb": true
   },
   "h_claire": {
    "name": "Claire Ardell Hamilton",
@@ -9410,11 +9482,15 @@
     ],
     [
      "Married",
-     "John Patrick “Eoin” O’Keeffe"
+     "John Patrick “Eoin” O’Keeffe, <b>1938</b>"
     ],
     [
      "Organisation",
      "<b>Cumann na mBan</b>"
+    ],
+    [
+     "Prize",
+     "<b>First Prize</b>, Gas Cookery Competition, Alliance &amp; Dublin Consumers’ Gas Company, Pembroke Technical School, <b>15 June 1938</b>"
     ],
     [
      "Buried",
@@ -9436,6 +9512,9 @@
      "t": "Their photograph, the two of them in deckchairs in the sun with a dog at her feet, appears on page 187 of Liz Gillis’s <i>The Women of the Irish Revolution</i>. It reached the publisher from her great-niece Miriam O’Keeffe and Miriam’s husband John Brennan, who hold the copyright in it."
     },
     {
+     "t": "<b>The gas cooker certificate.</b> On <b>15 June 1938</b>, the year she married Eoin, the Alliance &amp; Dublin Consumers’ Gas Company certified that she had been <i>examined in the management and use of a Gas Cooker at Pembroke Technical School</i> and awarded <b>First Prize</b> in its Gas Cookery Competition. It is made out to her as O’Brien, so the wedding came after June. In November 2026 John Brennan donated it to the National Library of Ireland on Miriam’s behalf, where Maria O’Shea of Special Collections regards it as a fine piece of social history and women’s history. As John observes, given the mores of the time, Eoin does not seem to have thought he needed the course himself."
+    },
+    {
      "t": "She outlived Eoin by eight years and died in 1995, aged about ninety-six."
     }
    ],
@@ -9451,6 +9530,10 @@
     {
      "key": "eoin_mairead",
      "cap": "Mairead “Peg” O’Brien with her husband Eoin O’Keeffe. She was in Cumann na mBan; he was in the Dublin Brigade of the IRA. Published in <i>The Women of the Irish Revolution</i>, Mercier Press, 2014."
+    },
+    {
+     "key": "cert_gas_1938",
+     "cap": "First Prize, Gas Cookery Competition, Alliance & Dublin Consumers’ Gas Company, Pembroke Technical School, 15 June 1938. Donated to the National Library of Ireland, November 2026."
     }
    ]
   },
