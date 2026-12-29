@@ -1,6 +1,6 @@
 {
  "_HOW_TO_EDIT": "Change the text below, save, commit, push. GitHub rebuilds the site in about a minute. RULE: never type a straight double-quote (\") inside any text. Use a curly quote or a single quote. Everything else is safe.",
- "lastUpdated": "29 November 2026",
+ "lastUpdated": "29 December 2026",
  "people": {
   "johnhogan": {
    "name": "John Hogan Foley",
@@ -945,7 +945,7 @@
    "vitals": [
     [
      "Born",
-     "c. <b>1883</b>, Sheffield, England"
+     "c. <b>1883</b>, <b>Sheffield</b>, England"
     ],
     [
      "Parents",
@@ -982,6 +982,10 @@
     [
      "Buried",
      "St John’s Cemetery, Attleboro"
+    ],
+    [
+     "Siblings",
+     "<b>Seven</b> · Marion · Annie · Nellie · Harry · Horace · Albert · John"
     ]
    ],
    "bio": [
@@ -1000,6 +1004,12 @@
     },
     {
      "t": "He is survived in it by three sons, Harry, Lewis and Horace, one daughter, Mrs. Omer Jette, nine grandchildren, and three sisters: Mrs. Annie Clegg, Mrs. Nellie White and Mrs. Marion Bromley."
+    },
+    {
+     "t": "<b>He named his youngest son for a brother he lost.</b> Horace Benson, the seventh of Lewis and Lucy's eight children, died in June 1904 at seventeen, six years after the family landed. Alonzo was about twenty-one. When his own fourth child was born in 1922 he called him Horace, and his sister Marion did the same with a son of hers. The name in this family is a memorial."
+    },
+    {
+     "t": "Of the eight, he was the one who stayed closest to home and the one the others' obituaries kept naming. He appears in his father's in 1918, his brother Albert's in 1943, his brother Harry's in 1945, and his mother's in 1948, always as Alonzo of Attleboro."
     }
    ],
    "rel": [
@@ -1019,7 +1029,14 @@
     "gold_sarah",
     "benson_kevin",
     "folHenryJ",
-    "venoSarah"
+    "venoSarah",
+    "benson_albert",
+    "benson_harry_lovett",
+    "benson_horace_1904",
+    "clegg_joseph",
+    "bromley_william",
+    "benson_emily",
+    "gold_emma"
    ],
    "life": "c.1883–1955",
    "pl": "Sheffield, Eng. → Oak Bluffs MA",
@@ -1694,6 +1711,9 @@
      "t": "The youngest of Alonzo and Josephine's four children. He served in the Navy, which quietly dismantles the family story that 'the records burned.' The 1973 records fire in St Louis touched only Army and Air Force files; his Navy record survived intact."
     },
     {
+     "t": "<b>He was named for an uncle who died at seventeen.</b> His father's brother Horace Benson died at Attleboro in June 1904, eighteen years before this Horace was born. His cousin Horace C. Bromley carried the same name for the same reason."
+    },
+    {
      "t": "To everyone who knew him he was “Benny.” His 90th-birthday cake in 2012 carried his young aviator portrait and the line ‘LCDR H. P. Benson, USN Ret.’, so while his wartime identification portrait shows him as a Lieutenant (junior grade), he retired a Lieutenant Commander."
     },
     {
@@ -1929,50 +1949,72 @@
     "lucyisabelle",
     "lillian",
     "union",
-    "mary_theresa"
+    "mary_theresa",
+    "benson_horace_1904",
+    "lewissheffield",
+    "lucygold"
    ],
    "life": "1922–2020",
    "pl": "Attleboro MA → Taunton MA"
   },
   "lewissheffield": {
    "name": "Lewis Benson",
-   "kicker": "Benson line · Sheffield, England",
-   "role": "The generation before emigration",
+   "kicker": "Benson line · Manchester to Attleboro",
+   "role": "Alonzo's father",
+   "pl": "Manchester → Sheffield → Attleboro MA",
+   "life": "c.1852–1918",
    "vitals": [
     [
      "Born",
-     "c. <b>1852</b>"
+     "c. <b>1852</b>, <b>Manchester</b>, England"
     ],
     [
-     "Died",
-     "<b>1918</b>"
+     "Trade",
+     "<b>Silversmith</b>, the Watson Company, Attleboro"
+    ],
+    [
+     "Emigrated",
+     "to Attleboro about <b>1898</b>, in his late forties"
     ],
     [
      "Married",
      "Lucy Goldsborough"
     ],
     [
-     "Residence",
-     "Sheffield, England"
+     "Children",
+     "<b>Eight</b> · Marion, Annie, Nellie, Harry, Horace, Alonzo, Albert, John"
     ],
     [
-     "Children",
-     "Annie · Marion · Nellie · Alonzo · John"
+     "Home",
+     "90 Dennis Street, Attleboro"
+    ],
+    [
+     "Died",
+     "<b>14 June 1918</b>, at home, in his 67th year"
+    ],
+    [
+     "Buried",
+     "the family lot, <b>Woodlawn Cemetery</b>, Attleboro"
     ]
    ],
    "bio": [
     {
-     "t": "Alonzo’s father, of Sheffield. His dates come from John Brennan’s revised Foley genealogy: born about 1852, died in 1918, so he lived to see the First World War end but never saw America."
+     "t": "<b>He emigrated, and this page used to say he did not.</b> Until today his entry carried an open question: whether Lewis ever crossed, or stayed in England while his wife and children went. His own obituary settles it. He died on the night of 14 June 1918 at his home, 90 Dennis Street, Attleboro, after an illness of some duration, having lived in the town twenty years."
     },
     {
-     "t": "His name echoes forward twice: Alonzo named his firstborn son Lewis for him, and his granddaughter Lucy carried his wife’s name."
+     "t": "<b>And he was not from Sheffield.</b> The obituary gives his birthplace as <b>Manchester</b>. Sheffield is where the children were born, so the family moved once inside England before it moved countries. This record had Manchester nowhere in it."
     },
     {
-     "t": "Sheffield’s metal trades are the likely root of the family account that the Bensons were jewelers in England."
+     "t": "<b>He was a silversmith at the Watson Company.</b> Attleboro built itself on jewellery and silver, and the Watson Co. was one of its larger silver houses. That one line explains the whole family: a silversmith father, a jewellery-polisher son in Harry, a toolmaker son in Albert, another toolmaker in Alonzo, a silver-polisher son-in-law in William Bromley, and a jewellery and tool manufacturer son-in-law in Joseph Clegg. They did not drift into the trade in America. They were recruited into it."
     },
     {
-     "t": "<b>Where he died is now an open question.</b> His widow had been living in Attleboro since about 1898 and died there in 1948. Whether Lewis crossed with her and died in Massachusetts in 1918, or stayed in Sheffield, is not established by anything here.",
-     "uncertain": true
+     "t": "<b>Eight children, not five.</b> His obituary names seven living: three daughters, Marion Bromley, Annie Clegg and Nellie White, and four sons, Harry of Providence, and <b>Alonzo</b>, Albert and John W., all of Attleboro. An eighth, Horace, had died in 1904 at seventeen. Lucy's 1948 obituary named only the five who outlived her, which is why this page has carried five for so long."
+    },
+    {
+     "t": "The funeral was held on the Monday afternoon from the Methodist church, Rev. E. E. Wells officiating, and he was buried at Woodlawn, in the lot where his wife, four of his children and two of his sons-in-law would follow him."
+    },
+    {
+     "t": "His name echoes forward twice: Alonzo named his firstborn son Lewis for him, and his granddaughter Lucy carried his wife's name."
     }
    ],
    "rel": [
@@ -1983,10 +2025,17 @@
     "benson_annie",
     "benson_marion",
     "benson_nellie",
-    "benson_john"
+    "benson_john",
+    "benson_albert",
+    "benson_harry_lovett",
+    "benson_horace_1904"
    ],
-   "pl": "Sheffield, England",
-   "life": "c.1852–1918"
+   "photos": [
+    {
+     "key": "bn_obit_lewis",
+     "cap": "<i>Attleboro Sun</i>, 15 June 1918. “Lewis Benson, a well known resident of Attleboro, employed for many years as a silversmith by the Watson Co., died last night at his home 90 Dennis st.” Born in Manchester; twenty years in Attleboro; seven surviving children named, <b>Alonzo</b> among them. Found by John Brennan, December 2026."
+    }
+   ]
   },
   "lucygold": {
    "name": "Lucy Goldsborough",
@@ -2015,7 +2064,7 @@
     ],
     [
      "Children",
-     "Annie (Clegg) · Marion (Bromley) · Nellie (White) · <b>Alonzo</b> · John"
+     "<b>Eight</b> · Marion · Annie · Nellie · Harry · Horace · <b>Alonzo</b> · Albert · John"
     ],
     [
      "Died",
@@ -2037,10 +2086,13 @@
      "t": "She was a member of Centenary Methodist church, which places the Sheffield side of this family as Methodist rather than Catholic, the only non-Catholic line in the whole record."
     },
     {
-     "t": "<b>Alonzo had four siblings.</b> The obituary names three daughters and two sons surviving her: Annie, who had married Joseph Clegg and with whom Lucy lived at 19 Summer Street; Marion Bromley; Nellie, who had married Harold White; Alonzo; and John Benson of Providence. Fifteen grandchildren and eleven great-grandchildren also survived her."
+     "t": "<b>Alonzo had seven siblings, not four.</b> Her 1948 obituary names the five children who outlived her: Annie Clegg, with whom she lived at 19 Summer Street; Marion Bromley; Nellie White; Alonzo; and John of Providence. That is survivors, not children. Her husband's obituary of 1918 adds <b>Harry</b> and <b>Albert</b>, and a notice of 1904 adds <b>Horace</b>, who died at seventeen. Eight in all."
     },
     {
      "t": "She had been in failing health for a year but confined to bed only two weeks. She died late on a Saturday afternoon at her daughter’s house, in her ninetieth year. Her body was entombed at Woodlawn pending burial in the family lot."
+    },
+    {
+     "t": "She buried a son at seventeen in 1904, her husband in 1918, her son Albert in 1943 and her son Harry in 1945, and died in 1948 in her ninetieth year at her daughter's house."
     }
    ],
    "rel": [
@@ -2051,7 +2103,10 @@
     "benson_annie",
     "benson_marion",
     "benson_nellie",
-    "benson_john"
+    "benson_john",
+    "benson_albert",
+    "benson_harry_lovett",
+    "benson_horace_1904"
    ],
    "pl": "Sheffield → Attleboro MA",
    "life": "c.1858–1948",
@@ -2059,6 +2114,10 @@
     {
      "key": "obit_lucy",
      "cap": "<i>Attleboro Sun</i>, 2 February 1948. Mrs. Lucy (Goldsborough) Benson, born in Sheffield to <b>William and Sarah (Howarth) Golsborough</b>, resident of Attleboro some fifty years, widow of Lewis Benson. Five children survive, including <b>Alonzo</b>."
+    },
+    {
+     "key": "bn_obit_lewis",
+     "cap": "Her husband's obituary, <i>Attleboro Sun</i>, 15 June 1918, which names seven of their children. Found by John Brennan, December 2026."
     }
    ]
   },
@@ -10255,107 +10314,251 @@
    ]
   },
   "benson_annie": {
-   "name": "Annie Clegg",
+   "name": "Annie (Benson) Clegg",
    "kicker": "Benson line · Sheffield",
-   "role": "Alonzo’s sibling",
+   "role": "Alonzo's sister",
    "vitals": [
+    [
+     "Born",
+     "c. <b>1880</b>, <b>Sheffield</b>, England"
+    ],
     [
      "Parents",
      "Lewis Benson & Lucy Goldsborough"
     ],
     [
-     "Brother",
-     "Alonzo D. Benson"
+     "Married",
+     "<b>Joseph Clegg</b>, about 1901 · 57 years"
+    ],
+    [
+     "Son",
+     "Harry B. Clegg"
+    ],
+    [
+     "Home",
+     "19 Summer Street, Attleboro · the family house"
+    ],
+    [
+     "Church",
+     "Murray Universalist"
+    ],
+    [
+     "Died",
+     "<b>19 August 1967</b>, Bristol County Hospital, aged 87"
+    ],
+    [
+     "Buried",
+     "Woodlawn Cemetery"
     ]
    ],
    "bio": [
     {
-     "t": "Married Joseph Clegg. Lucy lived with her at 19 Summer Street, Attleboro, and died there in 1948."
+     "t": "The last of Lewis and Lucy's eight children but one. When she died in August 1967 at eighty-seven, only her sister Nellie was left."
+    },
+    {
+     "t": "<b>19 Summer Street was the family house.</b> Her mother Lucy lived there with her and died there in 1948. Her brother Albert died there in 1943. Her sister Marion was living there when she died in 1960. Annie died out of it at the county hospital in 1967."
+    },
+    {
+     "t": "Her obituary spells her father <b>Louis</b>, the only document of the eight to do so. Every other one has Lewis.",
+     "uncertain": true
+    },
+    {
+     "t": "She left the Methodists for the <b>Murray Universalist</b> church, as her husband had. Her mother, her brother Albert and her sister Marion all stayed Centenary Methodist."
+    },
+    {
+     "t": "She and Joseph had one son, Harry B. Clegg, and by her death two grandchildren and two great-grandchildren."
     }
    ],
    "rel": [
     "lucygold",
     "lewissheffield",
-    "alonzo"
+    "alonzo",
+    "clegg_joseph",
+    "gold_emma",
+    "benson_marion",
+    "benson_nellie",
+    "benson_john",
+    "benson_albert",
+    "benson_harry_lovett",
+    "benson_horace_1904"
+   ],
+   "life": "c.1880–1967",
+   "pl": "Sheffield → Attleboro MA",
+   "photos": [
+    {
+     "key": "bn_obit_annie",
+     "cap": "<i>Attleboro Sun</i>, 21 August 1967. “Mrs. Annie (Benson) Clegg, 87, of 19 Summer St., died Saturday at Bristol County Hospital. Widow of Joseph Clegg and a resident of Attleboro for the past 75 years, she was born in Sheffield, England, a daughter of the late <b>Louis and Lucy (Goldsborough) Benson</b>.” Found by John Brennan, December 2026."
+    }
    ]
   },
   "benson_marion": {
-   "name": "Marion Bromley",
+   "name": "Marion (Benson) Bromley",
    "kicker": "Benson line · Sheffield",
-   "role": "Alonzo’s sibling",
+   "role": "Alonzo's sister",
    "vitals": [
+    [
+     "Born",
+     "c. <b>1878</b>, <b>Sheffield</b>, England"
+    ],
     [
      "Parents",
      "Lewis Benson & Lucy Goldsborough"
     ],
     [
-     "Brother",
-     "Alonzo D. Benson"
+     "Married",
+     "<b>William Bromley</b>, a silver polisher of Manchester"
+    ],
+    [
+     "Sons",
+     "William B. · John L. · <b>Horace C.</b> · Arthur"
+    ],
+    [
+     "Church",
+     "Centenary Methodist"
+    ],
+    [
+     "Died",
+     "<b>7 February 1960</b>, in a nursing home, aged 81"
+    ],
+    [
+     "Buried",
+     "the family lot, Woodlawn Cemetery"
     ]
    ],
    "bio": [
     {
-     "t": "Of Attleboro. Named in both her mother’s and her brother Alonzo’s obituaries."
+     "t": "The eldest of the eight, so far as the ages in the obituaries go. She married William Bromley, a Manchester man and a silver polisher, and they lived on Summer Street within a few doors of her parents."
+    },
+    {
+     "t": "<b>She named a son Horace.</b> Her brother Horace died in 1904 at seventeen. Her sons were William B., John L., <b>Horace C.</b> and Arthur. Her brother Alonzo did the same thing eighteen years later."
+    },
+    {
+     "t": "Arthur was alive at his father's death in 1937 and gone by hers in 1960, which gives a window but no date.",
+     "uncertain": true
+    },
+    {
+     "t": "She had been under a doctor's care for five years and died in a nursing home on a Sunday morning, aged eighty-one, leaving her sisters Annie and Nellie."
     }
    ],
    "rel": [
     "lucygold",
     "lewissheffield",
-    "alonzo"
+    "alonzo",
+    "bromley_william",
+    "benson_horace_1904",
+    "benson_annie",
+    "benson_nellie",
+    "benson_john",
+    "benson_albert",
+    "benson_harry_lovett"
+   ],
+   "life": "c.1878–1960",
+   "pl": "Sheffield → Attleboro MA",
+   "photos": [
+    {
+     "key": "bn_obit_marion",
+     "cap": "<i>Attleboro Sun</i>, 8 February 1960. “Mrs. Bromley, 81, Dies.” Born in Sheffield, 60 years in Attleboro, daughter of the late Lewis and Lucy (Goldsborough) Benson, a member of Centenary Methodist. Three surviving sons: William B., John L. and <b>Horace C.</b> Bromley. Found by John Brennan, December 2026."
+    }
    ]
   },
   "benson_nellie": {
-   "name": "Nellie White",
+   "name": "Nellie (Benson) White",
    "kicker": "Benson line · Sheffield",
-   "role": "Alonzo’s sibling",
+   "role": "Alonzo's sister · the last of the eight",
    "vitals": [
+    [
+     "Born",
+     "Sheffield, England"
+    ],
     [
      "Parents",
      "Lewis Benson & Lucy Goldsborough"
     ],
     [
-     "Brother",
-     "Alonzo D. Benson"
-    ]
-   ],
-   "bio": [
-    {
-     "t": "Married Harold White. Of Attleboro."
-    }
-   ],
-   "rel": [
-    "lucygold",
-    "lewissheffield",
-    "alonzo"
-   ]
-  },
-  "benson_john": {
-   "name": "John Benson",
-   "kicker": "Benson line · Sheffield",
-   "role": "Alonzo’s sibling",
-   "vitals": [
-    [
-     "Parents",
-     "Lewis Benson & Lucy Goldsborough"
+     "Married",
+     "<b>Harold White</b>"
     ],
     [
-     "Brother",
-     "Alonzo D. Benson"
+     "Of",
+     "Attleboro, Massachusetts"
+    ],
+    [
+     "Outlived",
+     "all seven of her brothers and sisters"
     ]
    ],
    "bio": [
     {
-     "t": "Of Providence, Rhode Island. The only one of the five who left Attleboro."
+     "t": "She appears in every one of these obituaries and has none of her own here yet. Named in her father's in 1918, her brother Albert's in 1943, her brother Harry's in 1945, her mother's in 1948, her sister Marion's in 1960 and her sister Annie's in 1967, where she is the only survivor listed."
     },
     {
-     "t": "He shares a name with his great-great-nephew, Brittany’s father."
+     "t": "<b>She was the last of the eight.</b> After August 1967 there was nobody left of Lewis and Lucy's children. Her own dates are the obvious next thing to look for.",
+     "uncertain": true
     }
    ],
    "rel": [
     "lucygold",
     "lewissheffield",
-    "alonzo"
-   ]
+    "alonzo",
+    "benson_annie",
+    "benson_marion",
+    "benson_john",
+    "benson_albert",
+    "benson_harry_lovett",
+    "benson_horace_1904"
+   ],
+   "pl": "Sheffield → Attleboro MA"
+  },
+  "benson_john": {
+   "name": "John W. Benson",
+   "kicker": "Benson line · Sheffield",
+   "role": "Alonzo's brother · Providence",
+   "vitals": [
+    [
+     "Born",
+     "Sheffield, England"
+    ],
+    [
+     "Parents",
+     "Lewis Benson & Lucy Goldsborough"
+    ],
+    [
+     "In 1918",
+     "of Attleboro, at his father's death"
+    ],
+    [
+     "By 1943",
+     "of <b>Providence</b>, with his brother Harry"
+    ],
+    [
+     "Died",
+     "before January 1948 · absent from his mother's obituary"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "His father's obituary of 1918 puts him in Attleboro. His brother Albert's of 1943 puts him in Providence, where Harry had also gone. Somewhere in those twenty-five years he followed his brother out of the state."
+    },
+    {
+     "t": "He is in Albert's obituary in November 1943 and gone from his mother's in January 1948, so he died in those four years.",
+     "uncertain": true
+    },
+    {
+     "t": "He shares a name with his great-great-nephew, Brittany's father."
+    }
+   ],
+   "rel": [
+    "lucygold",
+    "lewissheffield",
+    "alonzo",
+    "benson_annie",
+    "benson_marion",
+    "benson_nellie",
+    "benson_albert",
+    "benson_harry_lovett",
+    "benson_horace_1904"
+   ],
+   "pl": "Sheffield → Attleboro → Providence RI"
   },
   "fonrouge_pierre": {
    "name": "Pierre Fonrouge",
@@ -11290,6 +11493,422 @@
     "venoSarah",
     "venoMaryAlice",
     "venoGeorgeJr"
+   ]
+  },
+  "benson_horace_1904": {
+   "name": "Horace Benson",
+   "kicker": "Benson line · Sheffield",
+   "role": "Alonzo's brother · died at seventeen",
+   "pl": "Sheffield → Attleboro MA",
+   "life": "c.1886–1904",
+   "vitals": [
+    [
+     "Born",
+     "about <b>28 December 1886</b>, Sheffield, England"
+    ],
+    [
+     "Parents",
+     "Lewis Benson & Lucy Goldsborough"
+    ],
+    [
+     "Died",
+     "<b>12 June 1904</b>, at 15 Summer Street, Attleboro"
+    ],
+    [
+     "Aged",
+     "<b>17 years, 5 months and 15 days</b>"
+    ],
+    [
+     "Funeral",
+     "Methodist Episcopal Church · undertaker D. H. Smith"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "<b>Two of his nephews were named after him.</b> Horace Benson died on 12 June 1904, six years after the family reached America, at seventeen years, five months and fifteen days. The newspaper gives his age to the day, which is how his birth can be placed at the end of December 1886."
+    },
+    {
+     "t": "His brother Alonzo named a son <b>Horace</b> in 1922. His sister Marion named a son <b>Horace C. Bromley</b>. Neither of them ever met the boy their children were named for, or rather, both of them had, and that was the point."
+    },
+    {
+     "t": "The whole notice is four sentences: his address, his age, his parents, and the arrangements. <i>He was the son of Lewis and Lucy Benson.</i> There was a service of prayer at the house on the Tuesday afternoon, and the body was then taken to the Methodist Episcopal Church."
+    },
+    {
+     "t": "Nothing says what he died of.",
+     "uncertain": true
+    }
+   ],
+   "rel": [
+    "lewissheffield",
+    "lucygold",
+    "alonzo",
+    "horace",
+    "benson_marion"
+   ],
+   "photos": [
+    {
+     "key": "bn_obit_horace1904",
+     "cap": "<i>Attleboro Sun</i>, 13 June 1904. “Horace Benson of 15 Summer street died yesterday at the age of 17 years, 5 months and 15 days. He was the son of Lewis and Lucy Benson.” Found by John Brennan, December 2026."
+    }
+   ]
+  },
+  "benson_albert": {
+   "name": "Albert Benson",
+   "kicker": "Benson line · Sheffield",
+   "role": "Alonzo's brother",
+   "pl": "Sheffield → Attleboro MA",
+   "life": "c.1891–1943",
+   "vitals": [
+    [
+     "Born",
+     "c. <b>1891</b>, <b>Sheffield</b>, England"
+    ],
+    [
+     "Parents",
+     "Lucy (Goldsborough) Benson & the late Lewis Benson"
+    ],
+    [
+     "Trade",
+     "<b>Toolmaker</b>, the Jacob Mossberg company"
+    ],
+    [
+     "Home",
+     "19 Summer Street, Attleboro · 45 years in the city"
+    ],
+    [
+     "Died",
+     "<b>27 November 1943</b>, in his 53rd year"
+    ],
+    [
+     "Buried",
+     "the family lot, Woodlawn Cemetery"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "<b>His obituary is the one that gives the family Sheffield in print.</b> “Born in Sheffield, Eng., the son of Mrs Lucy (Goldsborough) Benson and the late Lewis Benson.” This record has described the Bensons as a Sheffield family for a long time on the strength of a family account. Here it is in a newspaper."
+    },
+    {
+     "t": "He was a toolmaker at the Jacob Mossberg company, the same trade as his brother Alonzo. He died at home at 19 Summer Street on a Saturday morning after several days' illness, death being unexpected, in his fifty-third year."
+    },
+    {
+     "t": "<b>His mother outlived him.</b> The obituary opens the survivor list with <i>in addition to his mother</i>, and Lucy had another five years to live. Three sisters and three brothers also survived him: Annie Clegg, Marion Bromley and Nellie White, all of Attleboro; Alonzo of Attleboro, and John and Harry of Providence."
+    },
+    {
+     "t": "Rev. Raymond W. Hibbard of Centenary Methodist church officiated at the John W. Money funeral home on Park Street, and he was buried in the family lot at Woodlawn."
+    }
+   ],
+   "rel": [
+    "lewissheffield",
+    "lucygold",
+    "alonzo",
+    "benson_annie",
+    "benson_marion",
+    "benson_nellie",
+    "benson_john",
+    "benson_harry_lovett"
+   ],
+   "photos": [
+    {
+     "key": "bn_obit_albert",
+     "cap": "<i>Attleboro Sun</i>, 27 November 1943. “Albert Benson Dies; Age 53.” A toolmaker at the Jacob Mossberg company, <b>born in Sheffield, Eng.</b>, son of Mrs Lucy (Goldsborough) Benson and the late Lewis Benson, 45 years in Attleboro. Found by John Brennan, December 2026."
+    }
+   ]
+  },
+  "benson_harry_lovett": {
+   "name": "Harry Lovett Benson",
+   "kicker": "Benson line · Sheffield",
+   "role": "Alonzo's brother · Providence",
+   "pl": "Sheffield → Attleboro → Providence RI",
+   "life": "1879–1945",
+   "vitals": [
+    [
+     "Born",
+     "<b>4 July 1879</b>, <b>Sheffield</b>, England"
+    ],
+    [
+     "Parents",
+     "Lewis Benson & Lucy Goldsborough"
+    ],
+    [
+     "In America",
+     "<b>45 years</b> at his death, so from about 1900"
+    ],
+    [
+     "Trade",
+     "<b>Jewellery polisher</b>"
+    ],
+    [
+     "Married",
+     "Emily Abbie Tolhurst, widow of Lauchlan McLean"
+    ],
+    [
+     "Home",
+     "389 Pine Street, Providence, Rhode Island"
+    ],
+    [
+     "Died",
+     "<b>15 December 1945</b>, at home, aged 66 years 5 months 11 days"
+    ],
+    [
+     "Cause",
+     "heart failure · coronary arteriosclerosis"
+    ],
+    [
+     "Buried",
+     "<b>Pocasset Cemetery</b>, Cranston, Plot 4200"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "He left Attleboro for Providence and stayed there. A jewellery polisher, like most of this family in one trade or another of the Attleboro silver business, he died at home at 389 Pine Street on a Saturday in December 1945."
+    },
+    {
+     "t": "<b>He is not the Harry in the divorce.</b> This tree already carries a Harry Benson who divorced a Zanna. That is Harry Alonzo Benson, Horace's brother, a generation younger. This Harry is Alonzo's brother, and the two were easy to confuse until the obituaries arrived."
+    },
+    {
+     "t": "He married <b>Emily Abbie Tolhurst</b>, a Birmingham woman who had already been widowed once: her first husband, Lauchlan McLean, died in 1915 at Attleboro. Emily outlived Harry by five years. They are buried together at Pocasset Cemetery in Cranston, away from the Woodlawn lot that holds the rest of his family."
+    },
+    {
+     "t": "His Rhode Island death certificate gives his birth exactly, <b>4 July 1879</b> at Sheffield, and his parents as Benson and Lucy. His funeral notice adds that he left three sisters and one brother in Attleboro: Annie Clegg, Nellie White, Marion Bromley and <b>Alonzo</b>."
+    }
+   ],
+   "rel": [
+    "lewissheffield",
+    "lucygold",
+    "alonzo",
+    "benson_emily",
+    "benson_annie",
+    "benson_marion",
+    "benson_nellie",
+    "benson_john",
+    "benson_albert"
+   ],
+   "photos": [
+    {
+     "key": "bn_obit_harry",
+     "cap": "<i>Attleboro Sun</i>, 17 December 1945. “Funeral Held for Harry Benson, who died Saturday at his home, 389 Pine St., Providence. He was a jewelry polisher and a native of England.” Three sisters and one brother, <b>Alonzo</b>, survive. Found by John Brennan, December 2026."
+    },
+    {
+     "key": "bn_death_harry",
+     "cap": "Rhode Island State Department of Health, certificate of death no. 2991. Harry Benson, born <b>4 July 1879</b> at Sheffield, England; 45 years in the United States; occupation jewellery; father Benson, mother Lucy; wife Emily A. Benson; died 15 December 1945 of heart failure; buried Pocasset Cemetery on the 17th. Found by John Brennan, December 2026."
+    }
+   ]
+  },
+  "benson_emily": {
+   "name": "Emily Abbie Tolhurst",
+   "kicker": "Benson line · Birmingham, England",
+   "role": "Harry Lovett Benson's wife",
+   "pl": "Birmingham → Attleboro → Providence RI",
+   "life": "1878–1950",
+   "vitals": [
+    [
+     "Born",
+     "<b>11 November 1878</b>, Birmingham, England"
+    ],
+    [
+     "Married 1",
+     "Lauchlan McLean (3 Feb 1875 – 1915), who died at Attleboro"
+    ],
+    [
+     "Married 2",
+     "<b>Harry Lovett Benson</b>"
+    ],
+    [
+     "Died",
+     "<b>6 May 1950</b>"
+    ],
+    [
+     "Buried",
+     "Pocasset Cemetery, Cranston, Plot 4200, with Harry"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "A Birmingham woman, widowed in 1915 when Lauchlan McLean died at Attleboro, and married afterwards to Harry Benson. She outlived him by five years and is buried beside him at Pocasset."
+    },
+    {
+     "t": "Her details come from John Brennan rather than from a document on this page, so the marriage date and the order of events are not yet fixed here.",
+     "uncertain": true
+    }
+   ],
+   "rel": [
+    "benson_harry_lovett",
+    "alonzo"
+   ]
+  },
+  "clegg_joseph": {
+   "name": "Joseph Clegg",
+   "kicker": "Benson line · Burnley, England",
+   "role": "Annie's husband",
+   "pl": "Burnley → Attleboro MA",
+   "life": "c.1878–1958",
+   "vitals": [
+    [
+     "Born",
+     "c. <b>1878</b>, <b>Burnley</b>, England"
+    ],
+    [
+     "Parents",
+     "John Clegg & <b>Emma Goldsborough</b>"
+    ],
+    [
+     "In Attleboro",
+     "<b>65 years</b>, so from about 1893"
+    ],
+    [
+     "Trade",
+     "retired manufacturer in the <b>jewellery and tool business</b>"
+    ],
+    [
+     "Married",
+     "Annie Benson, about 1901 · 57 years"
+    ],
+    [
+     "Church",
+     "Murray Universalist · Ezekiel Bates Lodge, A.F. and A.M."
+    ],
+    [
+     "Died",
+     "<b>24 September 1958</b>, Sturdy Memorial Hospital, in his 81st year"
+    ],
+    [
+     "Buried",
+     "the family lot, Woodlawn Cemetery"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "<b>John Brennan asked whether Joseph Clegg was a relative of his own wife. He was.</b> The obituary names his parents as John and <b>Emma (Goldsborough)</b> Clegg. Annie's mother was <b>Lucy Goldsborough</b>. If Emma and Lucy were sisters, as two Goldsborough women of the same generation out of the same corner of Lancashire and Yorkshire most likely were, then Joseph and Annie were first cousins."
+    },
+    {
+     "t": "That is not proved here. Lucy's parents are known, William Goldsborough and Sarah Howarth of Sheffield, and Emma's are not. Finding Emma in the same household would settle it.",
+     "uncertain": true
+    },
+    {
+     "t": "He was born at Burnley, came to Attleboro as a boy of about fifteen, and ended as a manufacturer in the jewellery and tool business rather than a workman in it, which is the only clear rise in fortune anywhere in this generation of the family."
+    },
+    {
+     "t": "He and Annie had been married fifty-seven years. He died at Sturdy Memorial Hospital after a week there, having been active as usual until he went in. A son, Harry B. Clegg, two grandchildren and a great-granddaughter survived him."
+    }
+   ],
+   "rel": [
+    "benson_annie",
+    "lucygold",
+    "gold_emma",
+    "alonzo",
+    "lewissheffield"
+   ],
+   "photos": [
+    {
+     "key": "bn_obit_jclegg",
+     "cap": "<i>Attleboro Sun</i>, 24 September 1958. “Born in Burnley, Eng., the deceased had made his home in Attleboro for 65 years. He was the son of the late John and <b>Emma (Goldsborough) Clegg</b> and was a retired manufacturer in the jewelry and tool business.” Found by John Brennan, December 2026."
+    }
+   ]
+  },
+  "gold_emma": {
+   "name": "Emma Goldsborough",
+   "kicker": "Benson line · England",
+   "role": "Joseph Clegg's mother · the possible link",
+   "vitals": [
+    [
+     "Married",
+     "John Clegg"
+    ],
+    [
+     "Son",
+     "Joseph Clegg (c.1878–1958), who married <b>Annie Benson</b>"
+    ],
+    [
+     "Question",
+     "was she a sister of <b>Lucy Goldsborough</b>?"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "She exists on this page for one reason: her surname. Her son Joseph married Annie Benson, whose mother was Lucy Goldsborough. Two Goldsborough women marrying into the same small circle of Lancashire metal families, one generation apart, is unlikely to be chance."
+    },
+    {
+     "t": "If Emma and Lucy were sisters, Joseph and Annie were first cousins and this branch folds back on itself. Nothing yet proves it.",
+     "uncertain": true
+    }
+   ],
+   "rel": [
+    "clegg_joseph",
+    "lucygold",
+    "benson_annie",
+    "gold_william"
+   ]
+  },
+  "bromley_william": {
+   "name": "William Bromley",
+   "kicker": "Benson line · Manchester, England",
+   "role": "Marion's husband",
+   "pl": "Manchester → Attleboro MA",
+   "life": "1871–1937",
+   "vitals": [
+    [
+     "Born",
+     "<b>1871</b>, <b>Manchester</b>, England"
+    ],
+    [
+     "Parents",
+     "John Bromley & Abigail Bowes"
+    ],
+    [
+     "Emigrated",
+     "about <b>1892</b>"
+    ],
+    [
+     "Trade",
+     "<b>Silver polisher</b>, all his working life"
+    ],
+    [
+     "Married",
+     "Marion Benson"
+    ],
+    [
+     "Sons",
+     "William, John, <b>Horace</b> and Arthur"
+    ],
+    [
+     "Home",
+     "3 Summer Street, Attleboro"
+    ],
+    [
+     "Died",
+     "<b>29 September 1937</b>, Sturdy Memorial Hospital, in his 67th year"
+    ],
+    [
+     "Buried",
+     "the family lot, Woodlawn Cemetery"
+    ]
+   ],
+   "bio": [
+    {
+     "t": "<b>Manchester again.</b> He was born there in 1871, the son of John and Abigail (Bowes) Bromley, and came to America about 1892. His father-in-law Lewis Benson was a Manchester man too. Whether the two families knew each other before Attleboro is not known, but they came from the same city and went into the same trade in the same small Massachusetts town."
+    },
+    {
+     "t": "He was a silver polisher and worked at that trade all his life."
+    },
+    {
+     "t": "<b>He named a son Horace.</b> William, John, Horace and Arthur. His wife's brother Horace had died in 1904 at seventeen. Alonzo did the same thing with his own son in 1922."
+    },
+    {
+     "t": "He fell and fractured his hip in June 1937 and was confined from then until he died at Sturdy Memorial Hospital on 29 September, in his sixty-seventh year. He left five sisters and a brother still in England."
+    }
+   ],
+   "rel": [
+    "benson_marion",
+    "lewissheffield",
+    "alonzo",
+    "benson_horace_1904"
+   ],
+   "photos": [
+    {
+     "key": "bn_obit_wbromley",
+     "cap": "<i>Attleboro Sun</i>, 29 September 1937. “William Bromley Of Summer St., Polisher, Passes.” Born at Manchester in 1871, son of John and Abigail (Bowes) Bromley, in America 45 years, a silver polisher all his life. Four sons: William, John, <b>Horace</b> and Arthur. Found by John Brennan, December 2026."
+    }
    ]
   }
  }
